@@ -807,23 +807,6 @@ Brief description of changes
 - [ ] Security review completed
 ```
 
-## 📚 Documentation
-
-### Architecture Deep Dive
-- [ARCHITECTURE.md](ARCHITECTURE.md) - Detailed system architecture
-- [ROADMAP.md](ROADMAP.md) - Future development plans
-- [API_DOCS.md](API_DOCS.md) - Complete API reference
-- [DEPLOYMENT.md](DEPLOYMENT.md) - Deployment guides
-
-### Context Engineering
-- [CONTEXT_ENGINEERING.md](CONTEXT_ENGINEERING.md) - Implementation details
-- [AI_AGENTS.md](AI_AGENTS.md) - Agent behavior documentation
-- [MEMORY_SYSTEM.md](MEMORY_SYSTEM.md) - Memory management guide
-
-### Development
-- [DEVELOPMENT.md](DEVELOPMENT.md) - Development setup and workflow
-- [TESTING.md](TESTING.md) - Testing strategies and guidelines
-- [PERFORMANCE.md](PERFORMANCE.md) - Performance optimization guide
 
 ## 🛠️ Technical Implementation
 
