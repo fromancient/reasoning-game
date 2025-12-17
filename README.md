@@ -115,23 +115,6 @@ This project represents a **state-of-the-art implementation** of multi-agent AI 
 - **🥈 Best Technical Demo** - Context Engineering Conference
 - **🥉 Open Source Excellence** - AI Gaming Category
 
-## 📞 Contact & Support
-
-### Core Team
-- **Dr. Sarah Chen** - Lead AI Researcher - [sarah@dnd-simulation.ai](mailto:sarah@dnd-simulation.ai)
-- **Marcus Rodriguez** - Technical Lead - [marcus@dnd-simulation.ai](mailto:marcus@dnd-simulation.ai)
-- **Dr. Elena Volkov** - Context Engineering Specialist - [elena@dnd-simulation.ai](mailto:elena@dnd-simulation.ai)
-
-### Community
-- **Discord**: [Join our community](https://discord.gg/dnd-simulation)
-- **Forum**: [Community discussions](https://forum.dnd-simulation.ai)
-- **GitHub**: [Issue tracking](https://github.com/your-org/dnd-simulation/issues)
-- **Newsletter**: [Stay updated](https://newsletter.dnd-simulation.ai)
-
-### Support
-- **Documentation**: [docs.dnd-simulation.ai](https://docs.dnd-simulation.ai)
-- **Help Center**: [help.dnd-simulation.ai](https://help.dnd-simulation.ai)
-- **Status Page**: [status.dnd-simulation.ai](https://status.dnd-simulation.ai)
 
 ## 📜 License & Legal
 
@@ -286,8 +269,8 @@ infrastructure/
 #### Quick Setup with Docker (Recommended)
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/dnd-simulation.git
-cd dnd-simulation
+git clone https://github.com/fromancient/reasoning-game.git
+cd reasoning-game
 
 # Run automated installation
 ./install.sh
@@ -305,8 +288,8 @@ docker-compose logs -f
 ### Automated Installation (Recommended)
 ```bash
 # Clone and setup everything automatically
-git clone https://github.com/your-org/dnd-simulation.git
-cd dnd-simulation
+git clone https://github.com/fromancient/reasoning-game.git
+cd reasoning-game
 
 # Run the installation script
 ./install.sh
