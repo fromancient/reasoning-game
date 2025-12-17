@@ -2,12 +2,6 @@
 
 > **A revolutionary AI-powered tabletop gaming experience that pushes the boundaries of multi-agent systems, context engineering, and interactive storytelling.**
 
-[![CI/CD Pipeline](https://github.com/your-org/dnd-simulation/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/your-org/dnd-simulation/actions/workflows/ci-cd.yml)
-[![Docker Image](https://img.shields.io/docker/pulls/your-org/dnd-simulation)](https://hub.docker.com/r/your-org/dnd-simulation)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
-[![Node.js 18+](https://img.shields.io/badge/node.js-18+-green.svg)](https://nodejs.org/)
-
 ## 🌟 Overview
 
 This project represents a **state-of-the-art implementation** of multi-agent AI systems for interactive gaming, featuring:
